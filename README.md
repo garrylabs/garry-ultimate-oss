@@ -522,6 +522,9 @@ garry-ultimate> Evaluate ax_unswarmed_navier_stokes_test on prandtl_navier_river
 
 ---
 
+<details>
+<summary><strong>Click to expand verbatim 4-tier reports & 2D/3D ASCII charts (ns_1 – ns_5)</strong></summary>
+
 ### Step 2: Swarm the 8 Domain Axioms into L1/L2 & `.jsonl`
 
 ```text
@@ -1040,6 +1043,8 @@ TIER 4: ANALYTICAL VERDICT & POST-CONDITION VERIFICATION
 ================================================================================
 ```
 
+</details>
+
 ---
 
 ### Step 3: Machine-Checkable Formal Certificates (Tier A `.smt2`/`.lean` + 39-Module Mathlib4)
@@ -1132,7 +1137,7 @@ Every commit and pull request is verified via GitHub Actions (`.github/workflows
 Formal derivations, the 463-declaration Lean 4 axiom manifest, adversarial falsification audits, and architectural specifications are documented in [`docs/WHITEPAPER.md`](docs/WHITEPAPER.md), [`docs/AXIOM_MANIFEST.md`](docs/AXIOM_MANIFEST.md), [`docs/FALSIFICATION_LOG.md`](docs/FALSIFICATION_LOG.md), and [`CITATION.cff`](CITATION.cff):
 
 ```text
-Nguyen, N. N. (2026). garry-ultimate-oss: Pure-Rust O(1) Interval SMT Kernel and Dual-Domain Lean 4 / Mathlib4 Formalization of the 3D Incompressible Navier-Stokes Equations on T^3 and R^3 (Version 4.0.0) [Computer software]. Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24252962 (v3.0.0 DOI: https://doi.org/10.5281/zenodo.24344944; v2.0.0 DOI: https://doi.org/10.5281/zenodo.24311836; SWHID: swh:1:dir:7049b138801f45f234580b17041ea08ed910428d)
+Nguyen, N. N. (2026). garry-ultimate-oss: Pure-Rust O(1) Interval SMT Kernel and Dual-Domain Lean 4 / Mathlib4 Formalization of the 3D Incompressible Navier-Stokes Equations on T^3 and R^3 (Version 4.0.0) [Computer software]. Zenodo Concept DOI: [https://doi.org/10.5281/zenodo.24252962](https://doi.org/10.5281/zenodo.24252962) (v4.0.0 DOI: [https://doi.org/10.5281/zenodo.24506648](https://doi.org/10.5281/zenodo.24506648); v3.0.0 DOI: [https://doi.org/10.5281/zenodo.24344944](https://doi.org/10.5281/zenodo.24344944); v2.0.0 DOI: [https://doi.org/10.5281/zenodo.24311836](https://doi.org/10.5281/zenodo.24311836); SWHID: swh:1:dir:7049b138801f45f234580b17041ea08ed910428d)
 
 Nguyen, N. N. (2026). A Pure-Rust O(1) Interval SMT Verifier and Dual-Domain Lean 4 / Mathlib4 Formalization of the 3D Incompressible Navier-Stokes Equations on T^3 and R^3 (Version 4.0.0) [Preprint]. Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24267995 (v4.0.0 DOI: https://doi.org/10.5281/zenodo.24502746; v3.0.0 DOI: https://doi.org/10.5281/zenodo.24346364)
 ```
